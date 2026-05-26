@@ -578,7 +578,7 @@ int main(int argc, char *argv[]) {
             uint16_t opcode;
             uint16_t reg[NUM_REGS] = {0};
             uint16_t pc = 0;
-            int LRUcounter;
+            int LRUcounter = 0;
 
             //run through the instructions
             bool halt = false;
