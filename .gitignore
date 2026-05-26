@@ -16,3 +16,6 @@ a.out
 
 # Zip archives
 *.zip
+
+# Docs (kept locally, not tracked)
+docs/
