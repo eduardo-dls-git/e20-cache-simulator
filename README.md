@@ -14,10 +14,7 @@ A C++ simulation of the E20 processor and a configurable two-level (L1/L2) cache
 ├── build/
 │   ├── sim              # Compiled binary for sim.cpp
 │   └── simcache         # Compiled binary for simcache.cpp
-├── traces/              # Memory access trace files (.bin + .s)
-└── docs/
-    ├── cache_simulator_prd.docx       # Project requirements document
-    └── cache_simulator_prototype.html # Visual prototype / diagram
+└── traces/              # Memory access trace files (.bin + .s)
 ```
 
 ---
