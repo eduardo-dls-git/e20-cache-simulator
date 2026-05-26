@@ -1,0 +1,18 @@
+# Compiled binaries
+build/sim
+build/simcache
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+*.iml
+
+# Object files and temp build artifacts
+*.o
+*.out
+a.out
+
+# Zip archives
+*.zip
